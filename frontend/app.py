@@ -286,6 +286,8 @@ def main_dashboard():
         balance_page()
     elif page == "👥 Worker Management":
         from frontend.pages.edit_salaries import worker_management_page
+import utils.transport
+import utils.session
         worker_management_page()
 
 

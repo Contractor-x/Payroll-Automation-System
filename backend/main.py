@@ -8,6 +8,8 @@ from backend.routes import auth, worker, payment
 from backend.database import init_db
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     """Create and configure FastAPI application"""
     
